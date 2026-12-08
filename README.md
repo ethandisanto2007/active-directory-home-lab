@@ -27,7 +27,7 @@ Built a Windows Server 2022 Active Directory home lab to develop hands-on experi
 - IT Support and Troubleshooting
 
 ## Project Screenshots
-Coming soon.
+Above ^^
 
 ## Future Improvements
 - Group Policy Objects (GPOs)
